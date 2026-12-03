@@ -2,8 +2,8 @@
 
 Come hang out while I work on open source. Watch on Bilibili or join the conversation on Discord and QQ.
 
-[![Watch on Bilibili][live-badge]][live-link]
 [![Join the Discord server][discord-badge]][discord-link]
+[![Watch on Bilibili][live-badge]][live-link]
 [![Join the QQ group][qq-badge]][qq-link]
 
 ## From the stream
@@ -12,9 +12,9 @@ Come hang out while I work on open source. Watch on Bilibili or join the convers
 - [Voice picker](https://voices.litomore.me) — Listen to samples and pick a voice to read your chat messages aloud.
 - [Artwork](https://github.com/litomore-live/assets) — Browse the pixel art, stream covers, and prompts behind them.
 
-[live-badge]: https://img.shields.io/badge/Bilibili_Live-007BA8?logo=bilibili&logoColor=fff&style=flat-square
+[live-badge]: https://img.shields.io/badge/Bilibili_Live-E9568E?logo=bilibili&logoColor=fff&style=flat-square
 [live-link]: https://live.bilibili.com/21532777
 [discord-badge]: https://img.shields.io/discord/1337011959781916723?style=flat-square&label=Discord&logo=discord&color=eee&labelColor=5865f2&logoColor=fff
 [discord-link]: https://discord.gg/XAEpsV3vQA
-[qq-badge]: https://img.shields.io/badge/QQ_Group-007C91?logo=qq&logoColor=fff&style=flat-square
+[qq-badge]: https://img.shields.io/badge/QQ_Group-1EBAFC?logo=qq&logoColor=fff&style=flat-square
 [qq-link]: https://qm.qq.com/q/annZa9CiTC
