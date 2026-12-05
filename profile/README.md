@@ -8,8 +8,10 @@ Come hang out while I work on open source. Watch on Bilibili or join the convers
 
 ## From the stream
 
+- [Website](https://github.com/litomore-live/website) — Explore the source behind [litomore.live](https://litomore.live), the home of my open-source streams.
 - [Stream notes](https://github.com/litomore-live/notes) — Find a tool I used or a link I mentioned on stream.
 - [Voice picker](https://voices.litomore.me) — Listen to samples and pick a voice to read your chat messages aloud.
+- [blivechat-say](https://github.com/litomore-live/blivechat-say) — Use this blivechat plugin to read Bilibili Live chat aloud.
 - [Artwork](https://github.com/litomore-live/assets) — Browse the pixel art, stream covers, and prompts behind them.
 
 [live-badge]: https://img.shields.io/badge/Bilibili_Live-E9568E?logo=bilibili&logoColor=fff&style=flat-square
