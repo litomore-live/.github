@@ -12,6 +12,7 @@ Come hang out while I work on open source. Watch on Bilibili or join the convers
 - [Stream notes](https://github.com/litomore-live/notes) — Find a tool I used or a link I mentioned on stream.
 - [Voice picker](https://litomore.live/voices/) — Listen to samples and pick a voice to read your chat messages aloud.
 - [blivechat-say](https://github.com/litomore-live/blivechat-say) — Use this blivechat plugin to read Bilibili Live chat aloud.
+- [LitoMore Live UI](https://github.com/litomore-live/ui) — Try buttons and dialogs in the [gallery](https://litomore-live.github.io/ui/) and copy prompts to give your app the same pixel art style.
 - [Artwork](https://github.com/litomore-live/assets) — Browse the pixel art, stream covers, and prompts behind them.
 
 ## Other tools I use on stream
