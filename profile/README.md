@@ -17,6 +17,7 @@ Come hang out while I work on open source. Watch on Bilibili or join the convers
 
 ## Other tools I use on stream
 
+- [agent-discord-presence](https://github.com/LitoMore/agent-discord-presence) — Show your active agent session on Discord with Rich Presence.
 - [dualsense-obs-overlay](https://github.com/LitoMore/dualsense-obs-overlay) — Show viewers your DualSense button presses, stick movements, and touchpad trails in OBS.
 - [litomore-skills](https://github.com/LitoMore/skills) — Explore the agent skills I use to write commit messages and keep stream notes.
 
